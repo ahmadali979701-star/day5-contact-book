@@ -14,3 +14,4 @@ A command-line Contact Book application developed in Python.
 ## How to Run
 
 python contact_book.py
+Updated project documentation.

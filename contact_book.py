@@ -76,3 +76,5 @@ while True:
     
     else:
         print("Invalid choice")
+
+        # Project completed successfully
